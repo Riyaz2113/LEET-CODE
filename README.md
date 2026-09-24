@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Riyaz2113/LEET-CODE/tree/master/0877-stone-game) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Riyaz2113/LEET-CODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/Riyaz2113/LEET-CODE/tree/master/2475-number-of-unequal-triplets-in-array) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Riyaz2113/LEET-CODE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## String
 |  |
 | ------- |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Riyaz2113/LEET-CODE/tree/master/0002-add-two-numbers) |
 | [0066-plus-one](https://github.com/Riyaz2113/LEET-CODE/tree/master/0066-plus-one) |
 | [0877-stone-game](https://github.com/Riyaz2113/LEET-CODE/tree/master/0877-stone-game) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Riyaz2113/LEET-CODE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/Riyaz2113/LEET-CODE/tree/master/3870-count-commas-in-range) |
 ## Recursion
 |  |
