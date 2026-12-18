@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0176-second-highest-salary](https://github.com/Riyaz2113/LEET-CODE/tree/master/0176-second-highest-salary) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/Riyaz2113/LEET-CODE/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0182-duplicate-emails](https://github.com/Riyaz2113/LEET-CODE/tree/master/0182-duplicate-emails) |
+| [1068-product-sales-analysis-i](https://github.com/Riyaz2113/LEET-CODE/tree/master/1068-product-sales-analysis-i) |
 ## Two Pointers
 |  |
 | ------- |
